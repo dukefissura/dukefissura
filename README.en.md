@@ -1,12 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
-  <img alt="dukefissura — Software Engineering and full-stack web development" src="assets/terminal-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.svg">
+  <img alt="dukefissura — Software Engineering and full-stack web development" src="assets/whoami-dark.svg" width="100%">
 </picture>
 
 <p align="right"><a href="README.md">Português</a> · <b>English</b></p>
 
-**Software Engineering** student at **Unipampa** (Brazil) and **full-stack** developer at **[Wedevteam](https://wedevteam.com.br)**.
+**Software Engineering** student and **full-stack** developer at **[Wedevteam](https://wedevteam.com.br)**.
 
 I like taking a small business's problem and turning it into a system that actually runs: a store that takes PIX payments, a catalog that becomes a WhatsApp order, a lead sheet that fills itself.
 

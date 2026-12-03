@@ -1,12 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
-  <img alt="dukefissura — Engenharia de Software e desenvolvimento web full-stack" src="assets/terminal-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.svg">
+  <img alt="dukefissura — Engenharia de Software e desenvolvimento web full-stack" src="assets/whoami-dark.svg" width="100%">
 </picture>
 
 <p align="right"><b>Português</b> · <a href="README.en.md">English</a></p>
 
-Estudante de **Engenharia de Software** na **Unipampa** e desenvolvedor **full-stack** na **[Wedevteam](https://wedevteam.com.br)**.
+Estudante de **Engenharia de Software** e desenvolvedor **full-stack** na **[Wedevteam](https://wedevteam.com.br)**.
 
 Gosto de pegar o problema de um negócio pequeno e transformar em sistema que roda de verdade: loja que vende pelo PIX, catálogo que vira pedido no WhatsApp, planilha de clientes que se preenche sozinha.
 
@@ -48,7 +48,7 @@ Gosto de pegar o problema de um negócio pequeno e transformar em sistema que ro
     </td>
     <td width="50%" valign="top">
       <a href="https://oficialtramanobre.com.br"><b>Trama Nobre</b></a><br>
-      <sub>Catálogo digital de uma fabricante de camisetas, com pedido direto pelo WhatsApp. Virou meu projeto de extensão na Unipampa.</sub><br><br>
+      <sub>Catálogo digital de uma fabricante de camisetas, com pedido direto pelo WhatsApp. Virou meu projeto de extensão na faculdade.</sub><br><br>
       <code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
     </td>
   </tr>
