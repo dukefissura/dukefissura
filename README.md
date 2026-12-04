@@ -10,7 +10,7 @@ Estudante de **Engenharia de Software** e desenvolvedor **full-stack** na **[Wed
 
 Gosto de pegar o problema de um negócio pequeno e transformar em sistema que roda de verdade: loja que vende pelo PIX, catálogo que vira pedido no WhatsApp, planilha de clientes que se preenche sozinha.
 
-**Agora:** na Ateliware, no time que implementa um novo software de controle para drones agrícolas. E contribuindo com o open source [Leonida](https://github.com/ItsNotRexed/Leonida).
+**Agora:** na Ateliware, no time que implementa um novo software de controle para drones agrícolas.
 
 ### Ferramentas
 
@@ -35,7 +35,7 @@ Gosto de pegar o problema de um negócio pequeno e transformar em sistema que ro
       <code>Electron</code> <code>React</code> <code>Hono</code> <code>LiveKit</code> <code>Turborepo</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ferragemschneider.com.br"><b>Ferragem Schneider</b></a><br>
+      <a href="https://ferragemschneider.com.br"><b>Ferragem Schneider</b></a> <sub>(site no ar, código privado)</sub><br>
       <sub>E-commerce completo de uma loja de ferragens: catálogo, carrinho, PIX transparente, painel admin e CI com ~260 testes.</sub><br><br>
       <code>React 19</code> <code>Express</code> <code>MySQL</code> <code>Mercado Pago</code> <code>Railway</code>
     </td>
@@ -47,7 +47,7 @@ Gosto de pegar o problema de um negócio pequeno e transformar em sistema que ro
       <code>Python</code> <code>NiceGUI</code> <code>Places API</code> <code>Google Sheets</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://oficialtramanobre.com.br"><b>Trama Nobre</b></a><br>
+      <a href="https://oficialtramanobre.com.br"><b>Trama Nobre</b></a> <sub>(site no ar, código privado)</sub><br>
       <sub>Catálogo digital de uma fabricante de camisetas, com pedido direto pelo WhatsApp. Virou meu projeto de extensão na faculdade.</sub><br><br>
       <code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
     </td>
