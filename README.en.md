@@ -35,7 +35,7 @@ I like taking a small business's problem and turning it into a system that actua
       <code>Electron</code> <code>React</code> <code>Hono</code> <code>LiveKit</code> <code>Turborepo</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ferragemschneider.com.br"><b>Ferragem Schneider</b></a> <sub>(live site, private code)</sub><br>
+      <a href="https://github.com/dukefissura/Schneider-Ecommerce"><b>Ferragem Schneider</b></a> <sub>(<a href="https://ferragemschneider.com.br">live site</a> · <a href="https://github.com/dukefissura/Schneider-Ecommerce">code</a>)</sub><br>
       <sub>Full e-commerce for a hardware store: catalog, cart, in-page PIX checkout, admin panel and CI running ~260 tests.</sub><br><br>
       <code>React 19</code> <code>Express</code> <code>MySQL</code> <code>Mercado Pago</code> <code>Railway</code>
     </td>
