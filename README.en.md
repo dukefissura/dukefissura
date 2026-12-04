@@ -10,7 +10,7 @@
 
 I like taking a small business's problem and turning it into a system that actually runs: a store that takes PIX payments, a catalog that becomes a WhatsApp order, a lead sheet that fills itself.
 
-**Now:** at Ateliware, on the team building a new control software for agricultural drones. Also contributing to the open-source project [Leonida](https://github.com/ItsNotRexed/Leonida).
+**Now:** at Ateliware, on the team building a new control software for agricultural drones.
 
 ### Tools
 
@@ -35,7 +35,7 @@ I like taking a small business's problem and turning it into a system that actua
       <code>Electron</code> <code>React</code> <code>Hono</code> <code>LiveKit</code> <code>Turborepo</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ferragemschneider.com.br"><b>Ferragem Schneider</b></a><br>
+      <a href="https://ferragemschneider.com.br"><b>Ferragem Schneider</b></a> <sub>(live site, private code)</sub><br>
       <sub>Full e-commerce for a hardware store: catalog, cart, in-page PIX checkout, admin panel and CI running ~260 tests.</sub><br><br>
       <code>React 19</code> <code>Express</code> <code>MySQL</code> <code>Mercado Pago</code> <code>Railway</code>
     </td>
@@ -47,7 +47,7 @@ I like taking a small business's problem and turning it into a system that actua
       <code>Python</code> <code>NiceGUI</code> <code>Places API</code> <code>Google Sheets</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://oficialtramanobre.com.br"><b>Trama Nobre</b></a><br>
+      <a href="https://oficialtramanobre.com.br"><b>Trama Nobre</b></a> <sub>(live site, private code)</sub><br>
       <sub>Digital catalog for a T-shirt manufacturer, with orders placed straight through WhatsApp. Became my university outreach project.</sub><br><br>
       <code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
     </td>
